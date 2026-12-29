@@ -1,0 +1,9 @@
+Feature,Mean_PR_AUC_Drop,Std_Across_Folds
+ROA_Comparable,0.01750000000000001,0.022897719440056818
+Debt_to_Assets_Comparable,0.015000000000000008,0.02255394767120727
+Interest_Coverage_Comparable,0.008833333333333335,0.019751933801248147
+Net_Profit_Margin_Comparable,0.00666666666666667,0.014907119849998604
+EBIT_Margin_Comparable,0.0,0.0
+Current_Ratio_Comparable,0.0,0.0
+OCF_to_Assets_Comparable,0.0,0.0
+Retained_Earnings_to_Assets,-0.012499999999999992,0.027950849718747353

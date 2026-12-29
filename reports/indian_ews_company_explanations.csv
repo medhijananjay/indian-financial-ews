@@ -1,0 +1,65 @@
+Company,Feature,Baseline_Score_Pct,Score_After_Replacement_Pct,Score_Change_Pct_Points
+Electrosteel Steels Limited,Current_Ratio_Comparable,97.83,97.39,-0.44
+Electrosteel Steels Limited,Debt_to_Assets_Comparable,97.83,89.12,-8.71
+Electrosteel Steels Limited,EBIT_Margin_Comparable,97.83,95.76,-2.07
+Electrosteel Steels Limited,Net_Profit_Margin_Comparable,97.83,86.82,-11.01
+Electrosteel Steels Limited,ROA_Comparable,97.83,80.64,-17.19
+Electrosteel Steels Limited,OCF_to_Assets_Comparable,97.83,89.24,-8.59
+Electrosteel Steels Limited,Retained_Earnings_to_Assets,97.83,81.94,-15.89
+Electrosteel Steels Limited,Interest_Coverage_Comparable,97.83,91.16,-6.67
+ABG Shipyard Limited,Current_Ratio_Comparable,96.68,96.48,-0.2
+ABG Shipyard Limited,Debt_to_Assets_Comparable,96.68,87.49,-9.19
+ABG Shipyard Limited,EBIT_Margin_Comparable,96.68,95.22,-1.47
+ABG Shipyard Limited,Net_Profit_Margin_Comparable,96.68,84.34,-12.34
+ABG Shipyard Limited,ROA_Comparable,96.68,77.08,-19.6
+ABG Shipyard Limited,OCF_to_Assets_Comparable,96.68,87.76,-8.93
+ABG Shipyard Limited,Retained_Earnings_to_Assets,96.68,80.19,-16.49
+ABG Shipyard Limited,Interest_Coverage_Comparable,96.68,85.0,-11.68
+Jindal Stainless Limited,Current_Ratio_Comparable,70.58,70.97,0.39
+Jindal Stainless Limited,Debt_to_Assets_Comparable,70.58,54.04,-16.54
+Jindal Stainless Limited,EBIT_Margin_Comparable,70.58,71.8,1.22
+Jindal Stainless Limited,Net_Profit_Margin_Comparable,70.58,68.96,-1.62
+Jindal Stainless Limited,ROA_Comparable,70.58,60.46,-10.12
+Jindal Stainless Limited,OCF_to_Assets_Comparable,70.58,71.83,1.25
+Jindal Stainless Limited,Retained_Earnings_to_Assets,70.58,58.12,-12.45
+Jindal Stainless Limited,Interest_Coverage_Comparable,70.58,64.14,-6.44
+Era Infra Engineering,Current_Ratio_Comparable,91.44,92.2,0.76
+Era Infra Engineering,Debt_to_Assets_Comparable,91.44,77.12,-14.32
+Era Infra Engineering,EBIT_Margin_Comparable,91.44,90.77,-0.66
+Era Infra Engineering,Net_Profit_Margin_Comparable,91.44,79.11,-12.33
+Era Infra Engineering,ROA_Comparable,91.44,73.11,-18.32
+Era Infra Engineering,OCF_to_Assets_Comparable,91.44,87.0,-4.43
+Era Infra Engineering,Retained_Earnings_to_Assets,91.44,76.83,-14.61
+Era Infra Engineering,Interest_Coverage_Comparable,91.44,80.7,-10.73
+Monnet Ispat & Energy,Current_Ratio_Comparable,85.87,84.7,-1.17
+Monnet Ispat & Energy,Debt_to_Assets_Comparable,85.87,67.21,-18.66
+Monnet Ispat & Energy,EBIT_Margin_Comparable,85.87,84.52,-1.35
+Monnet Ispat & Energy,Net_Profit_Margin_Comparable,85.87,78.07,-7.81
+Monnet Ispat & Energy,ROA_Comparable,85.87,67.62,-18.26
+Monnet Ispat & Energy,OCF_to_Assets_Comparable,85.87,79.23,-6.64
+Monnet Ispat & Energy,Retained_Earnings_to_Assets,85.87,76.62,-9.26
+Monnet Ispat & Energy,Interest_Coverage_Comparable,85.87,75.1,-10.77
+Lanco Infratech,Current_Ratio_Comparable,91.16,90.48,-0.68
+Lanco Infratech,Debt_to_Assets_Comparable,91.16,88.36,-2.8
+Lanco Infratech,EBIT_Margin_Comparable,91.16,87.59,-3.58
+Lanco Infratech,Net_Profit_Margin_Comparable,91.16,76.17,-14.99
+Lanco Infratech,ROA_Comparable,91.16,68.27,-22.9
+Lanco Infratech,OCF_to_Assets_Comparable,91.16,78.36,-12.8
+Lanco Infratech,Retained_Earnings_to_Assets,91.16,72.93,-18.24
+Lanco Infratech,Interest_Coverage_Comparable,91.16,77.95,-13.21
+Bhushan Steel Limited,Current_Ratio_Comparable,91.18,90.12,-1.06
+Bhushan Steel Limited,Debt_to_Assets_Comparable,91.18,75.14,-16.04
+Bhushan Steel Limited,EBIT_Margin_Comparable,91.18,91.33,0.15
+Bhushan Steel Limited,Net_Profit_Margin_Comparable,91.18,82.96,-8.22
+Bhushan Steel Limited,ROA_Comparable,91.18,74.18,-16.99
+Bhushan Steel Limited,OCF_to_Assets_Comparable,91.18,85.87,-5.31
+Bhushan Steel Limited,Retained_Earnings_to_Assets,91.18,75.89,-15.29
+Bhushan Steel Limited,Interest_Coverage_Comparable,91.18,83.66,-7.52
+Jyoti Structures Limited,Current_Ratio_Comparable,81.58,81.54,-0.04
+Jyoti Structures Limited,Debt_to_Assets_Comparable,81.58,76.57,-5.0
+Jyoti Structures Limited,EBIT_Margin_Comparable,81.58,80.33,-1.25
+Jyoti Structures Limited,Net_Profit_Margin_Comparable,81.58,73.95,-7.63
+Jyoti Structures Limited,ROA_Comparable,81.58,64.55,-17.03
+Jyoti Structures Limited,OCF_to_Assets_Comparable,81.58,70.88,-10.69
+Jyoti Structures Limited,Retained_Earnings_to_Assets,81.58,67.74,-13.84
+Jyoti Structures Limited,Interest_Coverage_Comparable,81.58,68.96,-12.61

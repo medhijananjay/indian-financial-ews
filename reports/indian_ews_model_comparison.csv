@@ -1,0 +1,3 @@
+Model,Company_Level_PR_AUC,Recall_at_5pct_Alert_Rate,Companies_Alerted,True_Positives,False_Positives,False_Negatives,Expected_Loss_20FN_1FP
+Logistic Regression,0.7802228327228327,0.1,2,1,1,9,181
+Random Forest,0.8201723276723276,0.2,2,2,0,8,160

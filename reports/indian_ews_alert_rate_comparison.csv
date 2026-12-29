@@ -1,0 +1,7 @@
+Model,Alert_Rate,Companies_Alerted,True_Positives,False_Positives,False_Negatives,True_Negatives,Precision,Recall,Expected_Loss,PR_AUC
+Logistic Regression,5%,2,1,1,9,29,0.5,0.1,181,0.7802228327228327
+Logistic Regression,10%,4,3,1,7,29,0.75,0.3,141,0.7802228327228327
+Logistic Regression,20%,8,6,2,4,28,0.75,0.6,82,0.7802228327228327
+Random Forest,5%,2,2,0,8,30,1.0,0.2,160,0.8201723276723276
+Random Forest,10%,4,3,1,7,29,0.75,0.3,141,0.8201723276723276
+Random Forest,20%,8,7,1,3,29,0.875,0.7,61,0.8201723276723276

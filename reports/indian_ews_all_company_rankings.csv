@@ -1,0 +1,41 @@
+Company,Actual,Predicted_Probability,Risk_Rank,Actual_Label,Model_Score_Pct
+Electrosteel Steels Limited,1,0.9804402039808394,1,Distressed,98.04
+ABG Shipyard Limited,1,0.9361511298519606,2,Distressed,93.62
+Jindal Stainless Limited,0,0.8814348817368344,3,Non-Distressed Peer,88.14
+Era Infra Engineering,1,0.8575938459939004,4,Distressed,85.76
+Monnet Ispat & Energy,1,0.7705397059121566,5,Distressed,77.05
+Lanco Infratech,1,0.7704135039544998,6,Distressed,77.04
+Bhushan Steel Limited,1,0.7403768580145673,7,Distressed,74.04
+Jyoti Structures Limited,1,0.6861795763688349,8,Distressed,68.62
+NCC Limited,0,0.5870995068147239,9,Non-Distressed Peer,58.71
+BEML Limited,0,0.52397173945375,10,Non-Distressed Peer,52.4
+Alok Industries,1,0.5129992437669855,11,Distressed,51.3
+Jindal Saw Limited,0,0.4279790895241759,12,Non-Distressed Peer,42.8
+Amtek Auto,1,0.3754594032517773,13,Distressed,37.55
+Welspun Corp Limited,0,0.3324270627866031,14,Non-Distressed Peer,33.24
+Jaypee Infratech,1,0.2918800718227511,15,Distressed,29.19
+Steel Authority of India Limited,0,0.2685018096563342,16,Non-Distressed Peer,26.85
+Power Grid Corporation of India Limited,0,0.2565665127735924,17,Non-Distressed Peer,25.66
+JSW Steel Limited,0,0.2359764544507069,18,Non-Distressed Peer,23.6
+IRB Infrastructure Developers Limited,0,0.2321144467049046,19,Non-Distressed Peer,23.21
+DLF Limited,0,0.2065384774004756,20,Non-Distressed Peer,20.65
+KEC International Limited,0,0.1731694208354105,21,Non-Distressed Peer,17.32
+Skipper Limited,0,0.1324447893145372,22,Non-Distressed Peer,13.24
+Maharashtra Seamless Limited,0,0.11183782285471,23,Non-Distressed Peer,11.18
+Torrent Power Limited,0,0.1107769704755417,24,Non-Distressed Peer,11.08
+Vardhman Textiles Limited,0,0.0792751943182414,25,Non-Distressed Peer,7.93
+NTPC Limited,0,0.075877419124981,26,Non-Distressed Peer,7.59
+Arvind Limited,0,0.0536457164061703,27,Non-Distressed Peer,5.36
+Kalpataru Power Transmission Limited,0,0.0516082136678112,28,Non-Distressed Peer,5.16
+Larsen & Toubro Limited,0,0.0435217185650419,29,Non-Distressed Peer,4.35
+Prestige Estates Projects Limited,0,0.0361710182922127,30,Non-Distressed Peer,3.62
+NMDC Limited,0,0.0358077583417182,31,Non-Distressed Peer,3.58
+Bharat Forge Limited,0,0.0182968426664778,32,Non-Distressed Peer,1.83
+Oberoi Realty Limited,0,0.0160285446856223,33,Non-Distressed Peer,1.6
+Motherson Sumi Systems Limited,0,0.0158487103302936,34,Non-Distressed Peer,1.58
+Thermax Limited,0,0.0151731840339913,35,Non-Distressed Peer,1.52
+Ratnamani Metals & Tubes Limited,0,0.0105292420875826,36,Non-Distressed Peer,1.05
+Sundram Fasteners Limited,0,0.0097541822301542,37,Non-Distressed Peer,0.98
+K.P.R. Mill Limited,0,0.0085530263383204,38,Non-Distressed Peer,0.86
+Kalyani Steels Limited,0,0.0058654224090817,39,Non-Distressed Peer,0.59
+KNR Constructions Limited,0,0.0058362651635635,40,Non-Distressed Peer,0.58

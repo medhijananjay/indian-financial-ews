@@ -1,0 +1,4 @@
+Company,Actual,Predicted_Probability,Risk_Rank,Actual_Label,Model_Score_Pct
+Alok Industries,1,0.5129992437669855,11,Distressed,51.3
+Amtek Auto,1,0.3754594032517773,13,Distressed,37.55
+Jaypee Infratech,1,0.2918800718227511,15,Distressed,29.19

@@ -1,0 +1,9 @@
+Risk_Rank,Company,Actual_Label,Predicted_Probability
+1,Electrosteel Steels Limited,Distressed,98.04
+2,ABG Shipyard Limited,Distressed,93.62
+3,Jindal Stainless Limited,Non-Distressed Peer,88.14
+4,Era Infra Engineering,Distressed,85.76
+5,Monnet Ispat & Energy,Distressed,77.05
+6,Lanco Infratech,Distressed,77.04
+7,Bhushan Steel Limited,Distressed,74.04
+8,Jyoti Structures Limited,Distressed,68.62

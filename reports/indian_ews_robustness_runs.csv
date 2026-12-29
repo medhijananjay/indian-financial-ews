@@ -1,0 +1,11 @@
+Seed,Model,PR_AUC,Recall_20pct,Precision_20pct,True_Positives,False_Positives,False_Negatives,Expected_Loss
+21,Logistic Regression,0.8196031746031747,0.7,0.875,7,1,3,61
+21,Random Forest,0.8655880230880231,0.7,0.875,7,1,3,61
+42,Logistic Regression,0.7802228327228327,0.6,0.75,6,2,4,82
+42,Random Forest,0.8201723276723276,0.7,0.875,7,1,3,61
+63,Logistic Regression,0.7476587301587301,0.7,0.875,7,1,3,61
+63,Random Forest,0.8447546897546897,0.7,0.875,7,1,3,61
+84,Logistic Regression,0.75505328005328,0.5,0.625,5,3,5,103
+84,Random Forest,0.8718650793650793,0.7,0.875,7,1,3,61
+105,Logistic Regression,0.7973701298701298,0.7,0.875,7,1,3,61
+105,Random Forest,0.8509415584415584,0.7,0.875,7,1,3,61

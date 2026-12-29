@@ -1,0 +1,11 @@
+Metric,Value
+Total observations,120
+Total columns,134
+Unique companies,40
+Distressed observations,30
+Peer observations,90
+Duplicate complete rows,0
+Duplicate company-period rows,0
+Missing company names,0
+Missing Period_End,0
+Completely empty rows,0
